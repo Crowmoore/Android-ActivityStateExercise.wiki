@@ -8,4 +8,4 @@ Screenshot of the TextEntry dialog
 
 Screenshot of the saved state
 
-<img src="https://github.com/Crowmoore/Android-ActivityStateExercise/blob/master/screenshots/state1.png" alt="saved state" width=200px>
+<img src="https://github.com/Crowmoore/Android-ActivityStateExercise/blob/master/screenshots/state1.png" alt="saved state" height=200px>
